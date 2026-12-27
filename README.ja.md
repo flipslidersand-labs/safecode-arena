@@ -126,6 +126,11 @@ cargo fmt
 
 実装済みの機能（マージ済みの変更は[変更履歴](CHANGELOG.md)、言語別のステージは言語表を参照）: SQLite 永続化 + リグレッション検出。Wasm サンドボックス。**多言語対応**: Rust / Python / Go / JavaScript / TypeScript を拡張子で自動判定。**Mutation Testing**: Rust（`cargo-mutants`）、Python（`mutmut`）、Go（`gremlins`）。**Criterion ベンチマーク**で performance 軸を実測。**LLM セマンティックレビュー**（Claude / Ollama）で reasoning 軸を採点。**`generate` コマンド**: 自然言語の spec から N 候補を生成して自動で順位付け。GitHub Actions CI でリグレッションを検出。
 
+## 分析
+
+- [分析](docs/analysis.md): 改修の指針・観点別の評価・改善点
+- [数字の推移](docs/metrics.csv): 週ごとのコミット・PR・Issue など
+
 ## ライセンス
 
 MIT
